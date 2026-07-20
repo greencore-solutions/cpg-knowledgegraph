@@ -4,6 +4,8 @@ AI Agent Skills for the GSC CPG Knowledge Graph.
 
 **Live MCP endpoint:** `https://mcp.cpgknowledgegraph.ai/mcp`
 
+**Registry tile:** [`io.github.greencore-solutions/cpg-knowledge-graph`](https://registry.modelcontextprotocol.io/?q=io.github.greencore-solutions%2Fcpg-knowledge-graph) — server code home: [greencore-solutions/mcp-cpg-gtin](https://github.com/greencore-solutions/mcp-cpg-gtin)
+
 ## Install
 
 Download the latest release from [Releases](https://github.com/greencore-solutions/cpg-knowledgegraph/releases) and extract to your local Skills folder for Claude Code, Cursor, or other Skill-supporting clients.
