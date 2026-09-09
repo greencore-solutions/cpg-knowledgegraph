@@ -1,0 +1,15 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "gsc-cpg",
+  "owner": {
+    "name": "GreenCore Solutions Corp.",
+    "url": "https://cpgknowledgegraph.ai"
+  },
+  "plugins": [
+    {
+      "name": "gsc-cpg",
+      "source": "./",
+      "description": "Agent Skills for CPG-to-retail-grocery agentic procurement via the GSC CPG Knowledge Graph"
+    }
+  ]
+}

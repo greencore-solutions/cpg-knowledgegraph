@@ -1,0 +1,8 @@
+{
+  "name": "gsc-cpg",
+  "description": "Agent Skills for CPG-to-retail-grocery agentic procurement: the GSC CPG Knowledge Graph (makers, retail banners, 49 sovereign nodes, GTINs, ACM-68000 eligibility) and the AI-Orderability onboarding flow",
+  "version": "1.1.0",
+  "author": {
+    "name": "GreenCore Solutions Corp."
+  }
+}
